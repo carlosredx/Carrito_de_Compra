@@ -1,0 +1,60 @@
+import { Product } from '../types/store';
+
+export const initialProducts: Product[] = [
+  {
+    id: 'arroz-1kg',
+    name: 'Arroz grano largo 1 kg',
+    category: 'Abarrotes',
+    price: 1390,
+    stock: 18,
+    description: 'Producto basico para compras semanales.',
+  },
+  {
+    id: 'aceite-900ml',
+    name: 'Aceite maravilla 900 ml',
+    category: 'Abarrotes',
+    price: 2290,
+    stock: 12,
+    description: 'Formato familiar para cocina diaria.',
+  },
+  {
+    id: 'pan-hallulla',
+    name: 'Hallulla fresca 6 unidades',
+    category: 'Panaderia',
+    price: 1690,
+    stock: 10,
+    description: 'Pan fresco vendido por bolsa.',
+  },
+  {
+    id: 'bebida-15',
+    name: 'Bebida cola 1.5 L',
+    category: 'Bebidas',
+    price: 1990,
+    stock: 15,
+    description: 'Bebida retornable para once o almuerzo.',
+  },
+  {
+    id: 'agua-16',
+    name: 'Agua mineral 1.6 L',
+    category: 'Bebidas',
+    price: 1190,
+    stock: 22,
+    description: 'Agua sin gas en botella individual grande.',
+  },
+  {
+    id: 'detergente-800',
+    name: 'Detergente liquido 800 ml',
+    category: 'Limpieza',
+    price: 3490,
+    stock: 8,
+    description: 'Producto de limpieza para ropa de uso frecuente.',
+  },
+  {
+    id: 'lavalozas-750',
+    name: 'Lavalozas 750 ml',
+    category: 'Limpieza',
+    price: 1890,
+    stock: 14,
+    description: 'Articulo de limpieza para cocina.',
+  },
+];
